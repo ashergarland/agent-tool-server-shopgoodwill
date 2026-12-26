@@ -2,6 +2,18 @@
 
 <!-- What capability behavior changed and why? -->
 
+## Advisory contract review
+
+<!-- For behavior changes, propose the specification delta and concrete positive and negative
+acceptance examples before implementation. For a bug fix, capture the intended rule and failing
+example; mark disputed intent unresolved. For an internal change, explain why there is no
+observable effect and identify regression evidence. -->
+
+- Affected rule IDs, owners and revisions/versions:
+- Proposed delta and positive/negative examples, or no-observable-effect explanation:
+- Verification, unverified cases, gaps and open owner decisions:
+- Specification, examples and affected docs/runbooks synchronized in this PR:
+
 ## Validation
 
 - [ ] Formatting, linting, typechecking, tests/coverage, and build pass
