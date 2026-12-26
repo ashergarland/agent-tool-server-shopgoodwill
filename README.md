@@ -15,6 +15,10 @@ The checked-in package version remains `0.0.0-development`. A stable `vX.Y.Z` ta
 authoritative release version; the pinned shared release workflow stamps package and server
 metadata on its runner.
 
+For the observed contracts, acceptance examples, evidence and open decisions, see the
+[capability specification](docs/capability-specification.md). It is an advisory draft, not
+evidence of owner approval or live provider readiness.
+
 ## Tools
 
 All tools are `kind: "read"`, advertise the MCP read-only annotation, and declare
@@ -145,8 +149,8 @@ The current first-party sort control and buyer requests established these mappin
 No reliable authorized mapping was established for `relevance`; the current first-party sort
 control has no relevance option. Fixture mode supports deterministic relevance ordering, but an
 authorized search requesting `relevance` returns an explicit
-`unsupported_provider_feature` error. The tool default is `ending-soonest`, so omitted sorts remain
-usable in authorized mode without inventing a mapping.
+`bad_request` error with reason `unsupported_provider_feature`. The tool default is
+`ending-soonest`, so omitted sorts remain usable in authorized mode without inventing a mapping.
 
 ### Seller-directory evidence
 

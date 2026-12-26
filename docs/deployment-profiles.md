@@ -49,3 +49,9 @@ Provider readiness is distinct from process liveness. The public profiles descri
 shapes; immutable deployment pins, secret references, rollback intent, and operator desired state
 belong in private operator Git, while secret values and observed deployment evidence remain in
 their provider systems.
+
+The authorized readiness check inspects configuration, not the endpoint. Its detail calls the
+seller-directory route "verified", but neither that message nor a ready result probes the route,
+checks authorization, or establishes provider availability. The
+[capability specification](capability-specification.md#sgw-mode-001--provider-modes-and-readiness)
+records this discrepancy and the evidence limits.
